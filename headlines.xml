@@ -10,9 +10,56 @@
 		www.themountainmail.com - RSS Results
 		only for asset type(s) of article
 	</description>
-        <generator>TNCMS 1.97.2</generator>
+        <generator>TNCMS 1.98.0</generator>
         <docs>http://www.rssboard.org/rss-specification</docs>
         <ttl>30</ttl>
+
+        <item>
+            <title>Conservation Connection program gives update to commissioners</title>
+            <description>The Chaffee County Board of County Commissioners heard an update on the Community Conservation Connection program from Central Colorado Conservancy Program Director Suzanne Copping at their Dec. 14 work session.</description>
+            <pubDate>Mon, 14 Dec 2026 15:58:00 -0700</pubDate>
+            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/de26df06-41cd-4dfe-9b7e-c51dafd73626</guid>
+            <link>https://www.themountainmail.com/news/conservation-connection-program-gives-update-to-commissioners/article_de26df06-41cd-4dfe-9b7e-c51dafd73626.html</link>
+            <dc:creator>Josh Pike, OMG Reporter</dc:creator>
+            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/1/f1/1f1c361a-fb6f-11ee-9e0d-fb4e9be4e071/661d9c281290c.image.jpg?resize=300%2C223" length="604733" type="image/jpeg" />
+        </item>
+
+        <item>
+            <title>Humanists seek scholarship applicants</title>
+            <description>The Central Colorado Humanists announced the group is accepting applications until March 1 for its 2027 Educational Scholarship Program, supporting students who embody humanist values and a commitment to lifelong learning.</description>
+            <pubDate>Mon, 14 Dec 2026 14:38:00 -0700</pubDate>
+            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/b3b2e3f0-0c0a-405e-806d-5e03baad23d8</guid>
+            <link>https://www.themountainmail.com/news/humanists-seek-scholarship-applicants/article_b3b2e3f0-0c0a-405e-806d-5e03baad23d8.html</link>
+            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/b/e3/be372282-dce7-11ef-9eb7-9f776db52482/6797e348b67cc.image.jpg?crop=505%2C379%2C157%2C45&amp;resize=300%2C225&amp;order=crop%2Cresize" length="68482" type="image/jpeg" />
+        </item>
+
+        <item>
+            <title>Readers give thanks, farewell to 50 Burger</title>
+            <description>Dear Editor:</description>
+            <pubDate>Mon, 14 Dec 2026 14:30:00 -0700</pubDate>
+            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/81d56a7a-7775-4929-8817-5531c65b4020</guid>
+            <link>https://www.themountainmail.com/opinion/readers-give-thanks-farewell-to-50-burger/article_81d56a7a-7775-4929-8817-5531c65b4020.html</link>
+            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/3/74/37406688-69db-11ee-87be-3fef5851d183/65295ef835730.image.jpg?resize=300%2C204" length="246320" type="image/jpeg" />
+        </item>
+
+        <item>
+            <title>SHS girls’ basketball falls to Centauri 69-36</title>
+            <description>The Salida High School girls basketball team fell to 0-3 last week after once again being plagued by turnovers in a loss to a tough Centauri team Dec. 10.</description>
+            <pubDate>Mon, 14 Dec 2026 12:43:00 -0700</pubDate>
+            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/e1fb8eb2-3da5-4924-afd5-2b80515a2cb4</guid>
+            <link>https://www.themountainmail.com/news/shs-girls-basketball-falls-to-centauri-69-36/article_e1fb8eb2-3da5-4924-afd5-2b80515a2cb4.html</link>
+            <dc:creator>Jack Sellner, Sports Desk</dc:creator>
+            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/f/64/f6496ea2-baef-11ee-bae4-6fc85ab99ac6/65b1675cdbf19.image.jpg?resize=300%2C200" length="188577" type="image/jpeg" />
+        </item>
+
+        <item>
+            <title>AVHS launches ‘Home Fur the Holidays’ adoption promotion</title>
+            <description>To help more animals find loving homes this holiday season, Ark-Valley Humane Society announced its Home Fur the Holidays adoption promotion, which allows adopters to choose an adoption fee that works best for their family if they adopt by Dec.&#8230;</description>
+            <pubDate>Mon, 14 Dec 2026 11:40:00 -0700</pubDate>
+            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/6e428708-f829-5d2e-87b0-2e46efb1587b</guid>
+            <link>https://www.themountainmail.com/news/avhs-launches-home-fur-the-holidays-adoption-promotion/article_6e428708-f829-5d2e-87b0-2e46efb1587b.html</link>
+            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/b/41/b41339c3-96c8-521d-94ba-59f011903bc6/6b20263a725f1.image.png?crop=1247%2C626%2C23%2C123&amp;resize=300%2C151&amp;order=crop%2Cresize" length="139559" type="image/png" />
+        </item>
 
         <item>
             <title>Chaffee Economic Development Corp. holds Development Showcase</title>
@@ -157,54 +204,6 @@
             <link>https://www.themountainmail.com/news/lengerich-says-spartans-are-stronger-this-year-likely-to-take-league/article_c2fd142d-ce3e-4dff-b55f-616787db7d02.html</link>
             <dc:creator>Lijah Sampson, Mail Reporter</dc:creator>
             <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/f/00/f004a822-8c82-49f8-8e48-4151d89ed05f/6b1b4c1725370.image.jpg?crop=868%2C652%2C221%2C348&amp;resize=300%2C225&amp;order=crop%2Cresize" length="183769" type="image/jpeg" />
-        </item>
-
-        <item>
-            <title>Swim team sets sights high, has plans for the podium</title>
-            <description>Members of the Salida High School girls’ swim team have set high goals for themselves this year, with many having put in work to improve their strength, aiming for podium places at state.</description>
-            <pubDate>Thu, 10 Dec 2026 17:55:00 -0700</pubDate>
-            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/ed5f9b85-57a4-4d9a-b1f2-6f38a9f0a5a1</guid>
-            <link>https://www.themountainmail.com/news/swim-team-sets-sights-high-has-plans-for-the-podium/article_ed5f9b85-57a4-4d9a-b1f2-6f38a9f0a5a1.html</link>
-            <dc:creator>Lijah Sampson, Mail Reporter</dc:creator>
-            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/7/b3/7b33c625-980f-4c50-be7c-fcce3422f442/6b1b4ae9c852c.image.jpg?resize=300%2C199" length="192883" type="image/jpeg" />
-        </item>
-
-        <item>
-            <title>Bakers launch Arkansas Valley Art Education Fund</title>
-            <description>Buena Vista artist Evelyn Baker recently launched an area-of-interest fund under the Chaffee County Community Foundation called Arkansas Valley Art Education Fund.</description>
-            <pubDate>Thu, 10 Dec 2026 14:32:00 -0700</pubDate>
-            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/35b97880-30e3-4b42-85ec-416c81f95875</guid>
-            <link>https://www.themountainmail.com/news/bakers-launch-arkansas-valley-art-education-fund/article_35b97880-30e3-4b42-85ec-416c81f95875.html</link>
-            <dc:creator>Cailey McDermott, Managing Editor</dc:creator>
-            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/5/42/54224c28-e080-4d51-b47e-513972cf4a97/6b1a022a68b82.image.jpg?resize=300%2C200" length="236275" type="image/jpeg" />
-        </item>
-
-        <item>
-            <title>SPD arrests Salidan on nationwide warrant</title>
-            <description>Officers with the Salida Police Department arrested Salita Porter, 38 of Salida, on a nationwide felony arrest warrant charging vehicular assault and driving under the influence of alcohol Dec. 9.</description>
-            <pubDate>Thu, 10 Dec 2026 12:20:00 -0700</pubDate>
-            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/0c7e9494-7b5d-4f65-8cfa-cdfec1c336da</guid>
-            <link>https://www.themountainmail.com/news/spd-arrests-salidan-on-nationwide-warrant/article_0c7e9494-7b5d-4f65-8cfa-cdfec1c336da.html</link>
-            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/9/73/973e1913-44c8-40e5-bc44-cf0c475a8f78/6b1afca5d1218.image.jpg?resize=300%2C113" length="53207" type="image/jpeg" />
-        </item>
-
-        <item>
-            <title>Monarch to open No Name, tubing park this weekend</title>
-            <description>Ahead of expectations, Monarch Mountain will open both No Name Basin and the snow tubing park this weekend for the season.</description>
-            <pubDate>Thu, 10 Dec 2026 12:00:00 -0700</pubDate>
-            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/8bac3b57-dfb3-45f2-8738-4d4e19fc2244</guid>
-            <link>https://www.themountainmail.com/news/monarch-to-open-no-name-tubing-park-this-weekend/article_8bac3b57-dfb3-45f2-8738-4d4e19fc2244.html</link>
-            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/9/07/907feb94-eae6-4d7b-91bc-e848e9419eba/697bd10e3d892.image.jpg?crop=567%2C425%2C269%2C1062&amp;resize=300%2C225&amp;order=crop%2Cresize" length="349687" type="image/jpeg" />
-        </item>
-
-        <item>
-            <title>Salida BOE discusses SMS, budget and partnerships</title>
-            <description>The Salida Board of Education went over the amended budget and heard a detailed campus report from Salida Middle School Principal Michelle Saab at its Dec. 8 board meeting.</description>
-            <pubDate>Thu, 10 Dec 2026 11:01:00 -0700</pubDate>
-            <guid isPermaLink="false">http://www.themountainmail.com/tncms/asset/editorial/f50e7b29-f4e1-4daf-a6c2-7a4a8abfb9e6</guid>
-            <link>https://www.themountainmail.com/news/salida-boe-discusses-sms-budget-and-partnerships/article_f50e7b29-f4e1-4daf-a6c2-7a4a8abfb9e6.html</link>
-            <dc:creator>Laurel Swanz, Mail Reporter</dc:creator>
-            <enclosure url="https://bloximages.newyork1.vip.townnews.com/themountainmail.com/content/tncms/assets/v3/editorial/9/0a/90a28b19-7d21-4013-aff7-afb23aa58206/69e9085bf132e.image.jpg?crop=278%2C209%2C10%2C44" length="25996" type="image/jpeg" />
         </item>
 
     </channel>
